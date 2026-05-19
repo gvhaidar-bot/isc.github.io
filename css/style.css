@@ -1,0 +1,277 @@
+:root {
+  --bg: rgb(1, 1, 75);
+}
+* {
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+}
+
+body {
+  font-family: "inter", sans-serif;
+  background-color: var(--bg);
+  color: white;
+  /* min-height: 3000px; */
+}
+
+/* nav */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 7%;
+  background-color: rgb(255, 255, 255, 0.8);
+  border-bottom: 1px solid black;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 9999;
+}
+
+.navbar .logo {
+  font-size: 2rem;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.navbar .logo span {
+  color: rgb(255, 255, 0);
+}
+
+.navbar .navbar-nav a {
+  color: rgb(41, 8, 64);
+  display: inline-block;
+  margin: 0 1rem;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.navbar .navbar-nav a:hover {
+  color: yellow;
+}
+/* nav end */
+
+/* hero start */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url("../img/hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  display: block;
+  height: 30%;
+  width: 100%;
+  bottom: 0;
+  background: linear-gradient(0deg, rgba(1, 1, 75, 1) 8%, rgba(255, 255, 255, 0) 50%);
+}
+
+.hero .content {
+  padding: 14rem 7%;
+  max-width: 60rem;
+}
+
+.hero .content h1 {
+  font-size: 5em;
+  color: blue;
+  text-shadow: 1px 1px 3px rgb(0, 0, 0);
+  line-height: 1.2;
+}
+
+.hero .content h1 span {
+  color: yellow;
+  font-style: italic;
+}
+
+.hero .content p {
+  font-size: 1.6rem;
+  color: rgb(252, 245, 41);
+  margin-top: 1rem;
+  line-height: 1.4rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgb(0, 0, 0);
+  mix-blend-mode: difference;
+}
+
+.hero .content .cta {
+  margin-top: 1rem;
+  display: inline-block;
+  padding: 1rem 3rem;
+  background-color: blue;
+  color: white;
+  border-radius: 0.5rem;
+  text-shadow: 1px 1px 3px rgb(0, 0, 0);
+  transition: 0.3s;
+}
+
+.hero .content .cta:hover {
+  transform: scale(1.02);
+}
+/* hero end */
+
+/* about start */
+.about,
+.divisi,
+.contact {
+  padding: 10rem 7% 1.4rem;
+}
+
+.about h2,
+.divisi h2,
+.contact h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 3rem;
+}
+
+.about h2 span,
+.divisi h2 span,
+.contact h2 span {
+  color: yellow;
+}
+
+.about .row {
+  display: flex;
+}
+
+.about .row .about-img {
+  flex: 1 1 45rem;
+}
+
+.about .row .about-img img {
+  width: 100%;
+}
+.about .row .content {
+  flex: 1 1 35rem;
+  padding: 0 1rem;
+}
+
+.about .row .content h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+.about .row .content h3 span {
+  color: yellow;
+}
+.about .row .content p {
+  margin-bottom: 0.8rem;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+/* about end */
+
+/* visi dan misi start */
+.visi .visi-kami h3 {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.visi .visi-kami p {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.visi .misi h3 {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.visi .misi ul li {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  margin-left: 2rem;
+  font-weight: 500;
+}
+
+/* divi start */
+.divisi .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 5rem;
+  justify-content: center;
+}
+
+.divisi-card {
+  text-align: center;
+}
+.divisi .row .divisi-card img {
+  width: 80%;
+  margin-left: 1rem;
+}
+
+.divisi .row .divisi-card .divisi-title {
+  margin-top: 1.5rem;
+}
+/* divisi end */
+
+/* contact :start */
+.contact .contact-row {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.contact .nomer,
+.contact .email,
+.contact .instagram {
+  background-color: blue;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  text-shadow: 1px 1px 3px rgb(0, 0, 0);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.contact .nomer:hover,
+.contact .email:hover,
+.contact .instagram:hover {
+  background-color: rgb(0, 0, 200);
+  transform: scale(1.02);
+}
+
+.contact .email {
+  margin-top: 0;
+}
+
+.contact .instagram a {
+  margin-top: 0;
+  padding: 0;
+  background-color: transparent;
+  display: inline;
+  color: white;
+}
+
+.contact i {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2;
+}
+
+footer .credit {
+  margin-top: 2rem;
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+  color: blueviolet;
+  padding: 1rem 0;
+  height: 100px;
+  font-weight: bold;
+}
